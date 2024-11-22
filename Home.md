@@ -37,12 +37,12 @@ Untuk melakukan commit, disertakan perintah `git add` jika ingin menambahkan ber
 ```sh
 $ git add *
 $ git commit -am "Isikan anda lakukan untuk commit"
-```sh
+```
 Setelah commit, sebaiknya jangan edit, ubah, tambah, maupun hapus berkas/folder. Lebih baik langsung PUSH
 ```sh
 $ git push
 $ output omitted
-```sh
+```
 
 ### OK
 Selesai untuk belajar dari awal melalui klon. Anda dapat melakukan sendiri sembari bantuan lewat perintah `git --help` lebih lanjut. Atau cari internet atau komunikasi dengan AI.
